@@ -1,0 +1,206 @@
+[
+  {
+    "challengeCode": "gourmet_30",
+    "name": "ご当地グルメ制覇",
+    "description": "レストランのある道の駅を30箇所訪れよう",
+    "icon": "🍜",
+    "badgeCode": "challenge_gourmet_30",
+    "stationCodes": [
+      "P35-00046997","P35-002c6b36","P35-005e730c","P35-006473f4","P35-0138fd60",
+      "P35-01a88548","P35-01ae9614","P35-01e3fbb4","P35-021e1fb7","P35-023135c1",
+      "P35-028d9c1d","P35-02e23105","P35-02f4ac00","P35-038eb308","P35-03b62ef7",
+      "P35-03ecfb61","P35-04d3bed6","P35-053d503a","P35-053ed50c","P35-0579a56b",
+      "P35-05ca7d28","P35-071c4e3f","P35-075a49d4","P35-07990605","P35-07a16dcd",
+      "P35-07c663a1","P35-07f8980f","P35-0814b902","P35-086e088a","P35-089cc1d7"
+    ]
+  },
+  {
+    "challengeCode": "onsen_40",
+    "name": "温泉三昧",
+    "description": "温泉施設のある道の駅を40箇所訪れよう",
+    "icon": "♨️",
+    "badgeCode": "challenge_onsen_40",
+    "stationCodes": [
+      "P35-00046997","P35-01e3fbb4","P35-02f4ac00","P35-0a89e927","P35-0b4ed392",
+      "P35-0b615644","P35-0b81e4a3","P35-0c09d1d4","P35-107c9357","P35-10a2a9d3",
+      "P35-15cf9104","P35-16c40862","P35-16e65e78","P35-1cb9dc97","P35-22e54792",
+      "P35-2562361d","P35-2aae7b58","P35-2ab3dbce","P35-2ddeeed7","P35-314042b7",
+      "P35-318cbab2","P35-335eaac7","P35-33bd34d2","P35-3673d048","P35-3a711057",
+      "P35-42d1f069","P35-43e0dd4f","P35-4c47474a","P35-55f156b8","P35-5671261d",
+      "P35-5863e9f0","P35-5b152479","P35-5cdd5aab","P35-5ecfdebf","P35-5f29a8ab",
+      "P35-61b04c45","P35-62d867f6","P35-63b0fae1","P35-646c5252","P35-673878bd"
+    ]
+  },
+  {
+    "challengeCode": "camp_20",
+    "name": "キャンプ好きの聖地",
+    "description": "キャンプ場併設の道の駅を20箇所訪れよう",
+    "icon": "🏕️",
+    "badgeCode": "challenge_camp_20",
+    "stationCodes": [
+      "P35-02f4ac00","P35-053ed50c","P35-0c50b486","P35-10a2a9d3","P35-133acfab",
+      "P35-178e085a","P35-18039d63","P35-22e54792","P35-24ebc159","P35-2ab3dbce",
+      "P35-2b547025","P35-3a711057","P35-3e40ba0a","P35-3e515836","P35-53d35031",
+      "P35-58577523","P35-5863e9f0","P35-61b04c45","P35-646c5252","P35-6cba4124"
+    ]
+  },
+  {
+    "challengeCode": "tower_15",
+    "name": "絶景展望台めぐり",
+    "description": "展望台のある道の駅を15箇所訪れよう",
+    "icon": "🔭",
+    "badgeCode": "challenge_tower_15",
+    "stationCodes": [
+      "P35-002c6b36","P35-01ae9614","P35-02838e77","P35-02f4ac00","P35-0361b530",
+      "P35-038eb308","P35-03b62ef7","P35-0542e1fa","P35-07990605","P35-0814b902",
+      "P35-084b1b92","P35-086e088a","P35-08a7d1cf","P35-0a89e927","P35-0baca08f"
+    ]
+  },
+  {
+    "challengeCode": "ev_25",
+    "name": "EV充電スポット巡り",
+    "description": "EV充電施設のある道の駅を25箇所訪れよう",
+    "icon": "🔌",
+    "badgeCode": "challenge_ev_25",
+    "stationCodes": [
+      "P35-005e730c","P35-0138fd60","P35-01ae9614","P35-01d1470b","P35-026dc481",
+      "P35-028d9c1d","P35-04d3bed6","P35-053d503a","P35-05ca7d28","P35-071c4e3f",
+      "P35-07c663a1","P35-07f8980f","P35-0814b902","P35-08a7d1cf","P35-08ef9b86",
+      "P35-095566ec","P35-0a89e927","P35-0b560a3e","P35-0c09d1d4","P35-0c20d4d7",
+      "P35-0d1e5643","P35-0e05ec57","P35-0e7a7eb1","P35-0e9d2bfc","P35-0f564677"
+    ]
+  },
+  {
+    "challengeCode": "museum_15",
+    "name": "アート&ミュージアム巡り",
+    "description": "美術館・博物館のある道の駅を15箇所訪れよう",
+    "icon": "🖼️",
+    "badgeCode": "challenge_museum_15",
+    "stationCodes": [
+      "P35-005e730c","P35-026dc481","P35-0361b530","P35-07990605","P35-0afd42ae",
+      "P35-0b615644","P35-0c120061","P35-10198361","P35-10a2a9d3","P35-118b941c",
+      "P35-1588c61d","P35-17e131d6","P35-1870ef91","P35-192fd97b","P35-1fa0458d"
+    ]
+  },
+  {
+    "challengeCode": "hokkaido_20",
+    "name": "北海道グランドツアー",
+    "description": "北海道内の道の駅を20箇所訪れよう",
+    "icon": "🐄",
+    "badgeCode": "challenge_hokkaido_20",
+    "stationCodes": [
+      "P35-01a88548","P35-026dc481","P35-02f4ac00","P35-038eb308","P35-03edb8e8",
+      "P35-0542e1fa","P35-0579a56b","P35-075a49d4","P35-08a7dddd","P35-0afd42ae",
+      "P35-0b024a15","P35-0b615644","P35-0c50b486","P35-0e4475b4","P35-0fed7b43",
+      "P35-12d35029","P35-133acfab","P35-14bedb2c","P35-1588c61d","P35-15a484f0"
+    ]
+  },
+  {
+    "challengeCode": "shikoku_15",
+    "name": "四国道の駅めぐり",
+    "description": "四国4県(徳島・香川・愛媛・高知)の道の駅を15箇所訪れよう",
+    "icon": "🍊",
+    "badgeCode": "challenge_shikoku_15",
+    "stationCodes": [
+      "P35-021e1fb7","P35-0439cd04","P35-07990605","P35-0b4ed392","P35-0baca08f",
+      "P35-0da330b4","P35-1037a8e7","P35-1155a441","P35-118b941c","P35-153e99fc",
+      "P35-1828b18a","P35-1a44262b","P35-2109175b","P35-219bb4c8","P35-2a15ad0c"
+    ]
+  },
+  {
+    "challengeCode": "tokaido_15",
+    "name": "東海道15駅",
+    "description": "東海道沿線(東京〜大阪間)の道の駅を15箇所訪れよう",
+    "icon": "🗻",
+    "badgeCode": "challenge_tokaido_15",
+    "stationCodes": [
+      "P35-002c6b36","P35-02e23105","P35-03ecfb61","P35-03fa13e0","P35-0c266988",
+      "P35-0fdb7329","P35-107c9357","P35-112762fd","P35-11c47617","P35-16c40862",
+      "P35-17f758c7","P35-191cabfa","P35-1ab4adf6","P35-1abfe0d2","P35-1ae73c9f"
+    ]
+  },
+  {
+    "challengeCode": "sakura_6",
+    "name": "桜の名所めぐり",
+    "description": "「桜」の名を冠する道の駅を全て訪れよう",
+    "icon": "🌸",
+    "badgeCode": "challenge_sakura_6",
+    "stationCodes": [
+      "P35-16fdf05c","P35-45ec646e","P35-4e0f1006","P35-b8009d20","P35-e3d2ea7f","P35-ef0a24c9"
+    ]
+  },
+  {
+    "challengeCode": "umi_25",
+    "name": "海沿い25駅",
+    "description": "海・浜・港・岬にちなむ道の駅を25箇所訪れよう",
+    "icon": "🌊",
+    "badgeCode": "challenge_umi_25",
+    "stationCodes": [
+      "P35-0814b902","P35-0e05ec57","P35-10a2a9d3","P35-125d7810","P35-12d163a4",
+      "P35-150a4820","P35-155fba9b","P35-1ba1f053","P35-274d1217","P35-2c5f096f",
+      "P35-32909621","P35-3f367299","P35-408185b0","P35-426ffcf5","P35-60d784f7",
+      "P35-6fb579c7","P35-79048482","P35-806c8c02","P35-82cbc382","P35-836ea8a5",
+      "P35-9d112772","P35-a192855c","P35-dc054b07","P35-dc605126","P35-eb9e4c83"
+    ]
+  },
+  {
+    "challengeCode": "yama_30",
+    "name": "山と高原30駅",
+    "description": "山・高原・峠にちなむ道の駅を30箇所訪れよう",
+    "icon": "⛰️",
+    "badgeCode": "challenge_yama_30",
+    "stationCodes": [
+      "P35-0204acaf","P35-028d9c1d","P35-0814b902","P35-112762fd","P35-191cabfa",
+      "P35-1b7f09f3","P35-1ba1f053","P35-22202ea9","P35-2562361d","P35-264d14d2",
+      "P35-271dce84","P35-2a0a246b","P35-2d6cb64a","P35-335e773d","P35-3e48dd78",
+      "P35-4002bf8e","P35-42d1f069","P35-44cf1933","P35-4c6fd2ee","P35-4c8c3bf0",
+      "P35-5018c9b6","P35-52c20e79","P35-54fff2a9","P35-593ba9d4","P35-5d8825aa",
+      "P35-61b04c45","P35-6858325c","P35-7131cd53","P35-749ffb8a","P35-757f2139"
+    ]
+  },
+  {
+    "challengeCode": "stamprally_50",
+    "name": "スタンプラリー対象50駅",
+    "description": "全国8地方から選んだ道の駅50箇所を巡ろう",
+    "icon": "🎋",
+    "badgeCode": "challenge_stamprally_50",
+    "stationCodes": [
+      "P35-005e730c","P35-0138fd60","P35-04eec8bf","P35-0597632b","P35-08ef9b86",
+      "P35-0b560a3e","P35-0cddb7d4","P35-002c6b36","P35-01d1470b","P35-02e23105",
+      "P35-03ecfb61","P35-03fa13e0","P35-053ed50c","P35-095da9b3","P35-01e3fbb4",
+      "P35-023135c1","P35-028d9c1d","P35-03b62ef7","P35-05ca7d28","P35-06628a1e",
+      "P35-08dce57f","P35-021e1fb7","P35-0439cd04","P35-07990605","P35-0b4ed392",
+      "P35-0baca08f","P35-0da330b4","P35-1037a8e7","P35-01ff10a0","P35-04d3bed6",
+      "P35-053d503a","P35-071c4e3f","P35-07c663a1","P35-0d1e5643","P35-0ded5bf4",
+      "P35-00046997","P35-0204acaf","P35-02838e77","P35-0361b530","P35-07f8980f",
+      "P35-0814b902","P35-084b1b92","P35-006473f4","P35-01ae9614","P35-07a16dcd",
+      "P35-086e088a","P35-0c120061","P35-0ca63900","P35-0cb69ae6","P35-01a88548"
+    ]
+  },
+  {
+    "challengeCode": "gasstation_7",
+    "name": "レアスポット:ガソリンスタンド併設",
+    "description": "ガソリンスタンドを併設する希少な道の駅を全て(7箇所)訪れよう",
+    "icon": "⛽",
+    "badgeCode": "challenge_gasstation_7",
+    "stationCodes": [
+      "P35-1a1d88e3","P35-2684c670","P35-80fe88a0","P35-8d2a13e2","P35-ae5357e8","P35-dd6561ef","P35-e41568fe"
+    ]
+  },
+  {
+    "challengeCode": "wifi_35",
+    "name": "無線LAN完備35駅",
+    "description": "無線LANが使える道の駅を35箇所訪れよう",
+    "icon": "📶",
+    "badgeCode": "challenge_wifi_35",
+    "stationCodes": [
+      "P35-005e730c","P35-0138fd60","P35-01a88548","P35-028d9c1d","P35-02f4ac00",
+      "P35-0361b530","P35-03edb8e8","P35-03fa13e0","P35-075a49d4","P35-07990605",
+      "P35-0814b902","P35-089cc1d7","P35-08a7d1cf","P35-08ef9b86","P35-0afd42ae",
+      "P35-0b024a15","P35-0c09d1d4","P35-0c120061","P35-0c20d4d7","P35-0c266988",
+      "P35-0c50b486","P35-0d1e5643","P35-0dd521f6","P35-0e05ec57","P35-0e4475b4",
+      "P35-0fc927a0","P35-10198361","P35-107c9357","P35-107f1e14","P35-1084433c",
+      "P35-10ee7f03","P35-11c47617","P35-11fe4983","P35-13fb7ae4","P35-146db856"
+    ]
+  }
+]
